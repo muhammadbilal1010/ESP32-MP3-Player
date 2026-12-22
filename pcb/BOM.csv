@@ -1,0 +1,17 @@
+Ref,Component,Qty
+U1,ESP32-WROOM-32 DevKit 30-pin,1
+J1,Header 4P OLED SSD1306,1
+J2,Header 6P microSD SPI module,1
+J3,Header 6P PCM5102A DAC module,1
+J4,Header 5P HW-040 encoder,1
+J5,Header 5P USB-C charger+5V boost,1
+J6,JST/header 2P battery,1
+S1,SPST switch,1
+R1,47k resistor,1
+R2,47k resistor,1
+R3,1k resistor,1
+D1,LED,1
+C1,100uF electrolytic,1
+C2,100nF ceramic,1
+C3,100nF ceramic,1
+TP,Header 3P test points,1
