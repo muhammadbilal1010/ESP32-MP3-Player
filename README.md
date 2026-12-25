@@ -125,6 +125,10 @@ ESP32-MP3-Player/
 4. Select **ESP32 Dev Module**, upload, put MP3 files in the root of a
    FAT32 microSD card, and press play.
 
+If something does not work first time, see
+[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) for checks grouped by
+symptom (no tracks, no audio, blank OLED, encoder and Wi-Fi dashboard).
+
 > **Firmware note:** the sketch in `firmware/` was reconstructed from the
 > project report's specifications to document the design — it is not the
 > original sketch used on the prototype. It will be swapped for the
